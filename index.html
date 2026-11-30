@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>API Test Suite Runner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>API Test Suite Runner</h1>
+<div id="form">
+<label>URL: <input type="text" id="url" size="60"/></label><br/>
+<label>Method: <select id="method"><option>GET</option><option>POST</option><option>PUT</option><option>DELETE</option></select></label><br/>
+<label>Headers (JSON):<br/><textarea id="headers" rows="4" cols="60">{}</textarea></label><br/>
+<label>Body (raw):<br/><textarea id="body" rows="4" cols="60"></textarea></label><br/>
+<button id="runBtn">Run Test</button>
+<button id="compareBtn" disabled>Compare with Previous</button>
+</div>
+<h2>Result</h2>
+<pre id="result"></pre>
+<h2>Diff</h2>
+<pre id="diff"></pre>
+<script src="script.js"></script>
+</body>
+</html>
